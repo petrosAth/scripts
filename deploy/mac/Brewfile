@@ -44,6 +44,7 @@ cask "font-symbols-only-nerd-font"
 
 # --- Terminals ---------------------------------------------------------------
 cask "ghostty"
+cask "rex-app"
 
 # --- Editors and applications ------------------------------------------------
 cask "visual-studio-code"
@@ -53,12 +54,13 @@ cask "tableplus"
 cask "royal-tsx"
 cask "nextcloud"
 cask "raycast"
-cask "stats"
+cask "vorssaint"
 
 # --- Dev tools ---------------------------------------------------------------
 cask "docker-desktop"
 cask "postman"
 cask "postman-cli"
+cask "session-manager-plugin" # AWS CLI `aws ssm start-session` plugin
 
 # --- Web and chat ------------------------------------------------------------
 cask "firefox"
