@@ -6,6 +6,10 @@
 # `brew bundle cleanup` from an install path — it uninstalls anything not
 # listed.
 
+# Take over apps already installed outside Homebrew (e.g. a vendor-downloaded
+# Google Chrome) instead of failing because the app already exists.
+cask_args adopt: true
+
 # --- Prerequisites -----------------------------------------------------------
 brew "git"
 brew "gh"
@@ -48,7 +52,7 @@ cask "rex-app"
 
 # --- Editors and applications ------------------------------------------------
 cask "visual-studio-code"
-cask "cursor"
+cask "grok-build-app"
 cask "phpstorm"
 cask "tableplus"
 cask "royal-tsx"
@@ -74,4 +78,4 @@ cask "logitech-g-hub"
 
 # --- Window manager ----------------------------------------------------------
 tap "nikitabobko/tap"
-cask "aerospace"
+cask "nikitabobko/tap/aerospace", trusted: true
