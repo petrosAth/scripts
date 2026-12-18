@@ -56,10 +56,10 @@ ensure_homebrew() {
 }
 
 # Install every formula, cask, tap, and font in the Brewfile. brew bundle is
-# idempotent; --no-lock avoids writing a Brewfile.lock.json into the repo.
+# idempotent.
 install_brewfile() {
     _process "Installing Homebrew packages from Brewfile"
-    run brew bundle install --file="$BREWFILE" --no-lock
+    run brew bundle install --file="$BREWFILE"
     _success "Homebrew packages installed"
 }
 
